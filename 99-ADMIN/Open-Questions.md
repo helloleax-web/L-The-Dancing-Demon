@@ -138,3 +138,9 @@ Rincian yang masih terbuka:
 2. Jangan mengubah PROPOSAL menjadi CANON tanpa persetujuan eksplisit.
 3. Jangan mengulang pertanyaan yang prinsip dasarnya sudah diputuskan; catat hanya rincian yang memang masih terbuka.
 4. Jika ada informasi baru yang bertentangan dengan canon, tandai sebagai potensi kontradiksi dan minta keputusan kreator.
+
+
+## Catatan jembatan prekuel — 2026-12-30
+- Hollow Vale adalah fasilitas yang berbeda dari fasilitas penyintas di prekuel, tetapi berasal dari jaringan fasilitas era Bumi yang sama dan memakai bahasa desain yang sama.
+- Standar bukti Rina adalah benih samar budaya verifikasi Avarran (Arsip Lentera / International Authority).
+- LEAX hanya kembali ketika umat manusia menghadapi pemusnahan, sesuai janjinya; ini menjelaskan partisipasinya dalam Great War.
