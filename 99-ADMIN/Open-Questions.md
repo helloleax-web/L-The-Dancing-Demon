@@ -23,6 +23,7 @@ Status:
 ## 2. Peradaban kuno dan peninggalan
 
 - **Sudah ditetapkan sebagian:** Avarran adalah Bumi itu sendiri yang berubah sesudah kehancurannya (dicatat 2026-12-30). Cara dan waktu perubahannya masih terbuka.
+- **Sudah ditetapkan:** Sebagian kecil manusia selamat, antara lain di fasilitas bawah tanah atau tempat terlindung; manusia Avarran adalah keturunan mereka (dicatat 2026-12-30).
 
 - **OPEN:** Nama, lokasi pusat peradaban, struktur politik, masyarakat, dan kronologi peradaban kuno.
 - **OPEN:** Detail hak atas lokasi, benda peninggalan, dan informasi/hasil penelitian.
