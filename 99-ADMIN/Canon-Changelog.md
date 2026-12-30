@@ -213,6 +213,17 @@ Jika tanggal keputusan asli tidak tercatat, jangan menebaknya. Catat sebagai **t
 - Entitas kosmik tetap misteri, bukan final boss.
 - Dokumen: `01-CANON/01-STORY/Antagonist-Structure.md`.
 
+---
+## Avarran adalah Bumi yang berubah
+
+**Tanggal keputusan:** 2026-12-30
+**Tanggal pencatatan:** 2026-12-30
+**Jenis perubahan:** Klarifikasi canon; bukan retcon.
+
+- Avarran adalah Bumi itu sendiri yang berubah sesudah kehancurannya oleh entitas kosmik, bukan dunia lain yang terpisah.
+- Cara dan waktu perubahan tersebut belum ditentukan.
+
+
 
 
 
