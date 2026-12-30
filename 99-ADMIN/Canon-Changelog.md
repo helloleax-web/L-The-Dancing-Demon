@@ -134,3 +134,26 @@ Jika tanggal keputusan asli tidak tercatat, jangan menebaknya. Catat sebagai **t
 - Tanggal keputusan asli yang tidak tercatat tidak boleh direka.
 - Changelog tidak mengesahkan proposal yang masih terbuka.
 - Jika ada perbedaan antara ringkasan changelog dan dokumen canon, dokumen canon yang lebih spesifik harus diperiksa dan perbedaannya diselesaikan bersama kreator.
+
+---
+
+## Konsolidasi Paket Kanon v1.0
+
+**Tanggal keputusan asli:** Tidak seluruhnya tercatat secara terpisah.
+**Tanggal pencatatan konsolidasi:** 2026-12-30
+**Jenis perubahan:** Dokumentasi dan klarifikasi; bukan retcon.
+
+- Protagonis Tavian Rell dan kelompok utama (Seraphine Veyra, Kael Veyron, Mira Solenne, Daren Holt, Ilyra Nym) beserta dinamika dan perkembangan hubungan mereka.
+- Buku Pertama "Jalur yang Terlupakan": ekspedisi pemetaan, Fasilitas Hollow Vale, perebutan hak atas peninggalan, dan penutup yang mengarah ke perjalanan berikutnya; rencana delapan buku sampai "The Dancing Demon".
+- Lokasi Bellwether, Jalan Northglass, Rookbridge; organisasi Konsorsium Survei Meridian, Vellum & Iron Recovery, dan Arsip Lentera.
+- Sistem mana: enam parameter kemampuan, delapan cabang sihir, biaya dan kegagalan penggunaan mana.
+- Naskah Bab 01 "Pekerjaan yang Seharusnya Mudah" sebagai pembukaan cerita.
+- Dokumen: `01-CANON/Read-First.md`, `01-CANON/01-STORY/Premise-and-First-Book.md`, `01-CANON/02-CHARACTERS/Main-Cast.md`, `01-CANON/02-CHARACTERS/Relationships-and-Character-Development.md`, `01-CANON/03-WORLD/Ancient-Earth-and-Mana-System.md`, `01-CANON/03-WORLD/Setting-and-Organizations.md`, `01-CANON/04-SCRIPT/Chapter-01-The-Forgotten-Path.md`, `01-CANON/99-CONTINUITY/Canon-and-Undecided-Elements.md`.
+
+### Perapian dokumentasi 2026-12-30
+
+- Delapan salinan duplikat dokumen canon di `02-DRAFTS/` dihapus; versi resminya tetap di `01-CANON/`.
+- `99-ADMIN/Open-Questions.md` diperbarui agar tidak lagi mencatat protagonis, sistem mana, dan premis sebagai belum diputuskan.
+- README menautkan dokumen Paket Kanon v1.0; instruksi unggah lama di Read-First dihapus.
+- Perapian ini tidak mengubah isi canon dan tidak mengesahkan proposal apa pun.
+
