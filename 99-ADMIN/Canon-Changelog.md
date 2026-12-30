@@ -252,3 +252,13 @@ Jika tanggal keputusan asli tidak tercatat, jangan menebaknya. Catat sebagai **t
 
 
 
+---
+## Konsep multiverse loop
+
+**Tanggal keputusan:** 2026-12-30
+**Tanggal pencatatan:** 2026-12-30
+**Jenis perubahan:** Keputusan konsep cerita; bukan retcon.
+
+- Cerita utama dan prekuel adalah satu cerita besar.
+- Konsepnya multiverse yang berputar (loop).
+- Asal-usul kekuatan LEAX sengaja tidak dijelaskan secara jelas.
