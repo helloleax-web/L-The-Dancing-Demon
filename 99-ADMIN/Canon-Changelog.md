@@ -234,6 +234,17 @@ Jika tanggal keputusan asli tidak tercatat, jangan menebaknya. Catat sebagai **t
 - Manusia Avarran adalah keturunan para penyintas tersebut.
 - Pengetahuan tentang Bumi hilang dan berubah menjadi legenda yang tidak akurat.
 
+---
+## Era Bumi sebagai prekuel terpisah
+
+**Tanggal keputusan:** 2026-12-30
+**Tanggal pencatatan:** 2026-12-30
+**Jenis perubahan:** Klarifikasi struktur cerita; bukan retcon.
+
+- Era Bumi sebelum menjadi Avarran adalah cerita prekuel yang berbeda dan berdiri sendiri.
+- Rincian prekuel tidak dicampur ke cerita utama Tavian; yang dicatat di canon utama hanya fondasi bersamanya.
+
+
 
 
 
