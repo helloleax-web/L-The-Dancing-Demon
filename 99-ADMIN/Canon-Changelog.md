@@ -168,4 +168,16 @@ Jika tanggal keputusan asli tidak tercatat, jangan menebaknya. Catat sebagai **t
 - Avarran era sekarang adalah dunia fantasi pada masa setelah kehancuran Bumi kuno.
 - Dokumen: `01-CANON/World-Overview.md`, `01-CANON/03-WORLD/Setting-and-Organizations.md`, `99-ADMIN/Open-Questions.md`.
 
+---
+## Enam benua Avarran
+
+**Tanggal keputusan:** 2026-12-30
+**Tanggal pencatatan:** 2026-12-30
+**Jenis perubahan:** Keputusan canon baru; bukan retcon.
+
+- Avarran memiliki enam benua: Central Reach, Frostbound Expanse, Sunken Sands, Verdant Wilds, Ashen Frontier, dan Veiled Continent.
+- Nama-nama tersebut adalah nama kerja dan akan diganti dengan nama resmi.
+- Dokumen: `01-CANON/03-WORLD/Geography-of-Avarran.md`.
+
+
 
