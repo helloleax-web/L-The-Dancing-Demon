@@ -67,7 +67,7 @@ Status:
 
 ## 8. Geografi
 
-- **PROPOSAL:** Bentuk planet dan konsep enam benua dalam dokumen Geography.
+- **Sudah ditetapkan:** Avarran memiliki enam benua dengan karakter iklim masing-masing; nama benua saat ini masih nama kerja dan akan diganti (dicatat 2026-12-30). Lihat `01-CANON/03-WORLD/Geography-of-Avarran.md`.
 - **OPEN:** Peta final, nama benua, kerajaan, kota, samudra, dan lokasi penting.
 - **OPEN:** Ukuran, iklim, batas wilayah, serta persebaran spesies dan peradaban.
 - **OPEN:** Keberadaan portal, teleportasi, pulau melayang, dan fenomena geografis khusus.
