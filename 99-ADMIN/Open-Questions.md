@@ -47,12 +47,13 @@ Status:
 - **OPEN:** Identitas, penampilan, kepribadian, latar belakang, motivasi, dan kemampuan LEAX secara rinci.
 - **OPEN:** Alasan dan keadaan hilangnya LEAX setelah Great War.
 - **OPEN:** Hubungan LEAX dengan masing-masing Prasasti.
-- **OPEN:** Protagonis, karakter utama lain, antagonis, relasi, dan perkembangan karakter.
-- **Catatan dokumentasi:** Belum ada dokumen karakter khusus dalam struktur repository saat ini.
+- **OPEN:** Antagonis utama cerita.
+- **Sudah ditetapkan (Paket Kanon v1.0):** Protagonis Tavian Rell dan kelompok utama (Seraphine Veyra, Kael Veyron, Mira Solenne, Daren Holt, Ilyra Nym), termasuk dinamika dan perkembangan hubungan mereka. Lihat `01-CANON/02-CHARACTERS/Main-Cast.md` dan `01-CANON/02-CHARACTERS/Relationships-and-Character-Development.md`.
 
 ## 6. Sistem kekuatan
 
-- **PROPOSAL:** Apakah model mana, Mana Core, Mana Circuit, Mana Control, parameter kemampuan, kategori sihir, metode casting, dan tingkatan penguasaan diterima sebagai canon.
+- **Sudah ditetapkan (Paket Kanon v1.0):** Mana sebagai energi dasar, enam parameter kemampuan (kapasitas, daya keluaran, kendali, efisiensi, pemulihan, stabilitas), delapan cabang sihir, serta biaya dan kegagalan penggunaan mana. Lihat `01-CANON/03-WORLD/Ancient-Earth-and-Mana-System.md`.
+- **PROPOSAL:** Model Mana Core, Mana Circuit, dan Mana Control dari dokumen draft lama; belum ditetapkan apakah struktur tersebut berlaku.
 - **OPEN:** Apakah semua spesies atau fenomena supernatural menggunakan mana.
 - **OPEN:** Hubungan, jika ada, antara mana, NVR AGAIN, Resonansi Hitam, dan entitas kosmik.
 - **Prinsip kontinuitas:** Jangan otomatis menjelaskan entitas kosmik melalui mana atau menghubungkan Resonansi Hitam dengan sistem mana tanpa keputusan kreator.
@@ -121,9 +122,10 @@ Rincian yang masih terbuka:
 
 ## 12. Cerita
 
-- **OPEN:** Premis utama, protagonis, karakter pendukung, antagonis, konflik utama, urutan arc, dan ending.
-- **PROPOSAL:** Struktur arc dan kategori pengelolaan misteri dalam Story Framework.
-- **OPEN:** Sudut pandang, gaya narasi, rentang waktu cerita, dan titik awal kisah.
+- **Sudah ditetapkan (Paket Kanon v1.0):** Premis, protagonis dan kelompok utama, alur Buku Pertama "Jalur yang Terlupakan", titik awal kisah, serta rencana delapan buku. Lihat `01-CANON/01-STORY/Premise-and-First-Book.md` dan naskah `01-CANON/04-SCRIPT/Chapter-01-The-Forgotten-Path.md`.
+- **OPEN:** Antagonis utama dan ending final.
+- **OPEN:** Sudut pandang dan gaya narasi untuk bab-bab berikutnya, serta rentang waktu keseluruhan cerita.
+- **PROPOSAL:** Struktur arc umum dalam Story Framework tetap berstatus proposal dan tidak menggantikan rencana buku yang sudah ditetapkan.
 
 ---
 
