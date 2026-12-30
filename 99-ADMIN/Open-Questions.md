@@ -61,7 +61,7 @@ Status:
 ## 7. Spesies dan makhluk
 
 - **PROPOSAL:** Klasifikasi spesies, ras humanoid, monster, dan peringkat ancaman.
-- **OPEN:** Spesies yang benar-benar ada di dunia LEAX.
+- **Sudah ditetapkan:** Ras canon Avarran adalah Human, Elf, Dwarf, dan Beastfolk (dicatat 2026-12-30). Dragonkin dan Demonic Races tidak ditetapkan. Lihat `01-CANON/03-WORLD/Species-of-Avarran.md`.
 - **OPEN:** Status naga dan makhluk legendaris lain: spesies nyata, legenda, salah identifikasi, atau hal lain.
 - **OPEN:** Ekologi, persebaran, dan hubungan antarspesies.
 
