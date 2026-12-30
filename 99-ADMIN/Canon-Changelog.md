@@ -201,6 +201,19 @@ Jika tanggal keputusan asli tidak tercatat, jangan menebaknya. Catat sebagai **t
 - Belum ditentukan makhluk mana yang nyata dan mana yang tidak.
 - Dokumen: `01-CANON/03-WORLD/Species-of-Avarran.md`.
 
+---
+## Struktur antagonis berlapis
+
+**Tanggal keputusan:** 2026-12-30
+**Tanggal pencatatan:** 2026-12-30
+**Jenis perubahan:** Keputusan canon baru; bukan retcon.
+
+- Cerita tidak memiliki satu penjahat utama; perlawanan datang dari kepentingan yang bertabrakan atas peninggalan Bumi kuno.
+- Pihak tak dikenal yang membayar Kael adalah benang merah yang terungkap bertahap; identitasnya belum ditentukan.
+- Entitas kosmik tetap misteri, bukan final boss.
+- Dokumen: `01-CANON/01-STORY/Antagonist-Structure.md`.
+
+
 
 
 
