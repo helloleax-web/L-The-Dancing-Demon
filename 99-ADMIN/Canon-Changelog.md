@@ -262,3 +262,13 @@ Jika tanggal keputusan asli tidak tercatat, jangan menebaknya. Catat sebagai **t
 - Cerita utama dan prekuel adalah satu cerita besar.
 - Konsepnya multiverse yang berputar (loop).
 - Asal-usul kekuatan LEAX sengaja tidak dijelaskan secara jelas.
+---
+## Kekuatan LEAX di era Avarran
+
+**Tanggal keputusan:** 2026-12-30
+**Tanggal pencatatan:** 2026-12-30
+**Jenis perubahan:** Keputusan canon baru; bukan retcon.
+
+- Di era Avarran, LEAX masih memiliki kekuatannya, tetapi menahan diri dan tidak memakainya sembarangan.
+- Ia benar-benar memakainya pada Perang Besar / Resonansi Hitam.
+- Apakah kekuatannya masih ada sesudah ia hilang pasca-perang belum diketahui.
