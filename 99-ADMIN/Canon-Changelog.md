@@ -157,3 +157,15 @@ Jika tanggal keputusan asli tidak tercatat, jangan menebaknya. Catat sebagai **t
 - README menautkan dokumen Paket Kanon v1.0; instruksi unggah lama di Read-First dihapus.
 - Perapian ini tidak mengubah isi canon dan tidak mengesahkan proposal apa pun.
 
+---
+## Nama dunia: Avarran
+
+**Tanggal keputusan asli:** Tidak tercatat; nama ini seharusnya sudah tercatat sebelumnya.
+**Tanggal pencatatan:** 2026-12-30
+**Jenis perubahan:** Dokumentasi dan klarifikasi; bukan retcon.
+
+- Nama resmi dunia dalam cerita LEAX — The Dancing Demon adalah **Avarran**.
+- Avarran era sekarang adalah dunia fantasi pada masa setelah kehancuran Bumi kuno.
+- Dokumen: `01-CANON/World-Overview.md`, `01-CANON/03-WORLD/Setting-and-Organizations.md`, `99-ADMIN/Open-Questions.md`.
+
+
