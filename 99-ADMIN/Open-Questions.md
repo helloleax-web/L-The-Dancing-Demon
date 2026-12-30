@@ -47,7 +47,7 @@ Status:
 - **OPEN:** Identitas, penampilan, kepribadian, latar belakang, motivasi, dan kemampuan LEAX secara rinci.
 - **OPEN:** Alasan dan keadaan hilangnya LEAX setelah Great War.
 - **OPEN:** Hubungan LEAX dengan masing-masing Prasasti.
-- **OPEN:** Antagonis utama cerita.
+- **Sudah ditetapkan:** Struktur antagonis berlapis tanpa satu penjahat utama; identitas pihak yang membayar Kael masih terbuka (dicatat 2026-12-30). Lihat `01-CANON/01-STORY/Antagonist-Structure.md`.
 - **Sudah ditetapkan (Paket Kanon v1.0):** Protagonis Tavian Rell dan kelompok utama (Seraphine Veyra, Kael Veyron, Mira Solenne, Daren Holt, Ilyra Nym), termasuk dinamika dan perkembangan hubungan mereka. Lihat `01-CANON/02-CHARACTERS/Main-Cast.md` dan `01-CANON/02-CHARACTERS/Relationships-and-Character-Development.md`.
 
 ## 6. Sistem kekuatan
@@ -123,7 +123,7 @@ Rincian yang masih terbuka:
 ## 12. Cerita
 
 - **Sudah ditetapkan (Paket Kanon v1.0):** Premis, protagonis dan kelompok utama, alur Buku Pertama "Jalur yang Terlupakan", titik awal kisah, serta rencana delapan buku. Lihat `01-CANON/01-STORY/Premise-and-First-Book.md` dan naskah `01-CANON/04-SCRIPT/Chapter-01-The-Forgotten-Path.md`.
-- **OPEN:** Antagonis utama dan ending final.
+- **Sudah ditetapkan:** Struktur antagonis berlapis tanpa satu penjahat utama (dicatat 2026-12-30). Ending final masih terbuka.
 - **OPEN:** Sudut pandang dan gaya narasi untuk bab-bab berikutnya, serta rentang waktu keseluruhan cerita.
 - **PROPOSAL:** Struktur arc umum dalam Story Framework tetap berstatus proposal dan tidak menggantikan rencana buku yang sudah ditetapkan.
 
