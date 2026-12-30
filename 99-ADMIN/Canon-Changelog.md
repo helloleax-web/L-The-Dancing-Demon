@@ -179,5 +179,17 @@ Jika tanggal keputusan asli tidak tercatat, jangan menebaknya. Catat sebagai **t
 - Nama-nama tersebut adalah nama kerja dan akan diganti dengan nama resmi.
 - Dokumen: `01-CANON/03-WORLD/Geography-of-Avarran.md`.
 
+---
+## Ras canon Avarran
+
+**Tanggal keputusan:** 2026-12-30
+**Tanggal pencatatan:** 2026-12-30
+**Jenis perubahan:** Keputusan canon baru; bukan retcon.
+
+- Ras yang ditetapkan ada di Avarran: Human, Elf, Dwarf, dan Beastfolk.
+- Dragonkin dan Demonic Races tidak ditetapkan sebagai ras yang ada.
+- Dokumen: `01-CANON/03-WORLD/Species-of-Avarran.md`.
+
+
 
 
