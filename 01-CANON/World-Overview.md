@@ -3,7 +3,7 @@
 **Status: CANON untuk fakta yang dinyatakan; bagian kosong tetap UNKNOWN.**
 
 ## Nama dunia
-Dunia tempat cerita ini berlangsung bernama **Avarran**. Avarran pada era sekarang adalah dunia fantasi yang terbentuk pada masa setelah kehancuran Bumi kuno. Avarran adalah Bumi itu sendiri yang berubah sesudah kehancurannya, bukan dunia lain yang terpisah. Cara dan waktu perubahannya belum ditentukan.
+Dunia tempat cerita ini berlangsung bernama **Avarran**. Avarran pada era sekarang adalah dunia fantasi yang terbentuk pada masa setelah kehancuran Bumi kuno. Avarran adalah Bumi itu sendiri yang berubah sesudah kehancurannya, bukan dunia lain yang terpisah. Cara dan waktu perubahannya belum ditentukan. Sebagian kecil manusia selamat dari kehancuran tersebut, antara lain orang-orang yang berada di fasilitas bawah tanah atau tempat terlindung. Manusia Avarran adalah keturunan para penyintas itu; karena jumlah mereka sedikit dan tercerai-berai, pengetahuan tentang Bumi hilang dan berubah menjadi legenda yang tidak akurat.
 
 ## Genre dan nuansa
 Dunia LEAX menggabungkan:
