@@ -223,6 +223,18 @@ Jika tanggal keputusan asli tidak tercatat, jangan menebaknya. Catat sebagai **t
 - Avarran adalah Bumi itu sendiri yang berubah sesudah kehancurannya oleh entitas kosmik, bukan dunia lain yang terpisah.
 - Cara dan waktu perubahan tersebut belum ditentukan.
 
+---
+## Penyintas Bumi kuno
+
+**Tanggal keputusan:** 2026-12-30
+**Tanggal pencatatan:** 2026-12-30
+**Jenis perubahan:** Keputusan canon baru; bukan retcon.
+
+- Sebagian kecil manusia selamat dari kehancuran Bumi, antara lain di fasilitas bawah tanah atau tempat terlindung.
+- Manusia Avarran adalah keturunan para penyintas tersebut.
+- Pengetahuan tentang Bumi hilang dan berubah menjadi legenda yang tidak akurat.
+
+
 
 
 
