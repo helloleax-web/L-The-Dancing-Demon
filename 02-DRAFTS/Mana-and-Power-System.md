@@ -4,6 +4,8 @@
 
 Dokumen ini merangkum rancangan sistem kekuatan yang pernah diusulkan. Jangan menganggapnya sebagai fakta resmi dunia.
 
+**Catatan status 2026-12-30:** Enam parameter kemampuan (bagian 3) dan delapan cabang sihir (bagian 4) sudah ditetapkan sebagai canon dalam `01-CANON/03-WORLD/Ancient-Earth-and-Mana-System.md`. Bagian lain dokumen ini — asal-usul mana, Mana Core/Circuit/Control, metode penggunaan, sumber kemampuan, artefak, dan tingkatan penguasaan — tetap proposal.
+
 ## 1. Asal-usul mana
 Usulan: mana merupakan energi fundamental yang menjadi bagian dari struktur alam semesta. Mana netral, tidak memiliki moralitas atau kesadaran, dan dapat dimanipulasi.
 
