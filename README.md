@@ -40,11 +40,22 @@ Setiap informasi dalam World Bible menggunakan salah satu status berikut:
 
 ## 4. DOKUMENTASI CANON
 
+### Cerita dan tokoh
+- [Read First](01-CANON/Read-First.md)
+- [Premise and First Book](01-CANON/01-STORY/Premise-and-First-Book.md)
+- [Main Cast](01-CANON/02-CHARACTERS/Main-Cast.md)
+- [Relationships and Character Development](01-CANON/02-CHARACTERS/Relationships-and-Character-Development.md)
+
+### Naskah
+- [Chapter 01 — The Forgotten Path](01-CANON/04-SCRIPT/Chapter-01-The-Forgotten-Path.md)
+
 ### Dunia, sejarah, dan kosmologi
 
 - [World Overview](01-CANON/World-Overview.md)
 - [Ancient Civilization and Remnants](01-CANON/Ancient-Civilization-and-Remnants.md)
 - [Cosmology and Entity](01-CANON/Cosmology-and-Entity.md)
+- [Ancient Earth and Mana System](01-CANON/03-WORLD/Ancient-Earth-and-Mana-System.md)
+- [Setting and Organizations](01-CANON/03-WORLD/Setting-and-Organizations.md)
 
 ### Peristiwa dan peninggalan penting
 
@@ -76,6 +87,7 @@ Setiap informasi dalam World Bible menggunakan salah satu status berikut:
 
 - [Canon Changelog](99-ADMIN/Canon-Changelog.md) — riwayat penetapan dan perubahan canon.
 - [Open Questions](99-ADMIN/Open-Questions.md) — daftar pertanyaan dan keputusan yang belum diselesaikan.
+- [Canon and Undecided Elements](01-CANON/99-CONTINUITY/Canon-and-Undecided-Elements.md)
 
 ## 7. KEBIJAKAN PENGEMBANGAN
 
