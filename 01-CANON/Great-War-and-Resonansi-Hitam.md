@@ -22,3 +22,7 @@
 - Keadaan LEAX setelah menghilang.
 
 Jangan mengisi kekosongan tersebut dengan asumsi.
+
+## Kekuatan LEAX di era Avarran
+
+Di era Avarran, LEAX masih memiliki kekuatannya, tetapi ia menahan diri dan tidak memakainya sembarangan. Ia benar-benar memakainya pada Perang Besar / Resonansi Hitam. Apakah kekuatannya masih ada sesudah ia hilang pasca-perang belum diketahui.
