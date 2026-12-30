@@ -2,7 +2,7 @@
 
 **Status: DRAFT / PROPOSAL — daftar berikut bukan daftar canon.**
 
-**Catatan status 2026-12-30:** Human, Elf, dan Dwarf sudah canon karena muncul dalam kelompok utama (Tavian Rell dan kawan-kawan manusia, Ilyra Nym elf, Daren Holt dwarf). Beastfolk, Dragonkin, Demonic Races, dan seluruh makhluk legendaris di bawah ini masih proposal — belum diputuskan apakah benar-benar ada di Avarran, hanya legenda, atau salah identifikasi.
+**Catatan status 2026-12-30:** Human, Elf, Dwarf, dan Beastfolk sudah canon (lihat `01-CANON/03-WORLD/Species-of-Avarran.md`). Dragonkin dan Demonic Races tidak diadopsi sebagai ras yang ada di Avarran. Seluruh makhluk legendaris di bawah ini masih proposal — belum diputuskan apakah benar-benar ada di Avarran, hanya legenda, atau salah identifikasi.
 
 ## Kerangka klasifikasi yang diusulkan
 - Mortal Species.
@@ -21,7 +21,7 @@ Kategori dapat tumpang tindih; misalnya makhluk buatan dapat memiliki sifat supe
 - Dragonkin.
 - Demonic Races.
 
-Selain Human, Elf, dan Dwarf, belum ada konfirmasi bahwa ras lain dalam daftar ini benar-benar ada di Avarran.
+Selain Human, Elf, Dwarf, dan Beastfolk, belum ada konfirmasi bahwa ras lain dalam daftar ini benar-benar ada di Avarran.
 
 ## Contoh makhluk
 Naga, Phoenix, Leviathan, Behemoth, Griffin, Hydra, Kirin, Roc. Status masing-masing belum ditentukan; bisa berupa spesies nyata, legenda, atau salah identifikasi masyarakat.
