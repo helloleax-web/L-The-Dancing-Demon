@@ -2,6 +2,9 @@
 
 **Status: CANON untuk fakta yang dinyatakan; bagian kosong tetap UNKNOWN.**
 
+## Nama dunia
+Dunia tempat cerita ini berlangsung bernama **Avarran**. Avarran pada era sekarang adalah dunia fantasi yang terbentuk pada masa setelah kehancuran Bumi kuno.
+
 ## Genre dan nuansa
 Dunia LEAX menggabungkan:
 - Medieval Fantasy
