@@ -9,4 +9,9 @@ Ras yang ditetapkan ada di Avarran:
 - **Dwarf** — contoh dalam kelompok utama: Daren Holt.
 - **Beastfolk** — ras berkarakter hewan.
 
-Dragonkin dan Demonic Races tidak ditetapkan sebagai ras yang ada di Avarran dan tidak boleh dianggap ada tanpa keputusan kreator berikutnya. Status makhluk legendaris (naga, phoenix, leviathan, dan sejenisnya) dicatat terpisah dan belum diputuskan dalam dokumen ini. Spesies tidak menentukan budaya atau moralitas seseorang.
+Dragonkin dan Demonic Races tidak ditetapkan sebagai ras yang ada di Avarran dan tidak boleh dianggap ada tanpa keputusan kreator berikutnya. Spesies tidak menentukan budaya atau moralitas seseorang.
+
+## Makhluk legendaris
+
+Makhluk legendaris seperti naga, phoenix, leviathan, behemoth, griffin, hydra, kirin, dan roc berstatus campuran: sebagian benar-benar ada tetapi sangat langka, sebagian hanya legenda atau salah identifikasi masyarakat Avarran. Belum ditentukan makhluk mana yang nyata dan mana yang tidak, dan tokoh-tokoh dalam cerita tidak otomatis mengetahuinya.
+
