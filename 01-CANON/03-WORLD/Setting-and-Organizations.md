@@ -2,7 +2,7 @@
 **Status: KANON**
 
 ## Dunia masa kini
-Masyarakat masa kini secara umum memiliki kehidupan dan teknologi yang menyerupai fantasi abad pertengahan. Peninggalan Bumi kuno memiliki teknologi yang jauh lebih maju dalam beberapa bidang, tetapi tidak dalam segala hal. Masyarakat modern tidak otomatis memahami cara kerjanya.
+Masyarakat Avarran masa kini secara umum memiliki kehidupan dan teknologi yang menyerupai fantasi abad pertengahan. Peninggalan Bumi kuno memiliki teknologi yang jauh lebih maju dalam beberapa bidang, tetapi tidak dalam segala hal. Masyarakat modern tidak otomatis memahami cara kerjanya.
 
 ## Lokasi dalam buku pertama
 - **Bellwether:** kota pasar tempat ekspedisi mengumpulkan perbekalan.
