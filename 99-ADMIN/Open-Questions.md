@@ -11,7 +11,7 @@ Status:
 
 ## 1. Dunia dan kosmologi
 
-- **OPEN:** Nama resmi dunia.
+- **Sudah ditetapkan:** Nama resmi dunia adalah **Avarran** (ditegaskan kreator dan dicatat 2026-12-30).
 - **OPEN:** Ukuran planet, satelit, astronomi, dan kalender.
 - **OPEN:** Nama dan identitas peradaban kuno.
 - **OPEN:** Kronologi rinci kehancuran peradaban kuno.
