@@ -11,7 +11,7 @@
 6. Convergence Arc.
 7. Final Arc.
 
-Ini hanya kerangka umum. Belum ada premis, protagonis, antagonis, urutan arc, atau ending final yang ditetapkan di dokumen ini.
+Ini hanya kerangka bantu umum. Premis, protagonis Tavian Rell dan kelompok utama, serta rencana delapan buku di dunia Avarran sudah ditetapkan sebagai canon (lihat `01-CANON/01-STORY/Premise-and-First-Book.md`); kerangka arc di atas tidak menggantikan rencana buku tersebut. Antagonis utama dan ending final masih terbuka.
 
 ## Database karakter
 Setiap karakter dapat memiliki:
