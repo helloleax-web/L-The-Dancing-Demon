@@ -2,7 +2,7 @@
 
 **Status: DRAFT / PROPOSAL — belum disahkan.**
 
-Dokumen ini adalah usulan geografi untuk **Avarran**. Nama dan jumlah benua di bawah ini belum disahkan kreator. Lokasi canon Buku Pertama (Bellwether, Jalan Northglass, Rookbridge, Fasilitas Hollow Vale) belum dipetakan ke benua mana pun dalam usulan ini.
+Dokumen ini adalah usulan geografi untuk **Avarran**. Struktur enam benua kini sudah canon dalam `01-CANON/03-WORLD/Geography-of-Avarran.md` dengan nama kerja; bagian lain draft ini (perairan, geografi mana, transportasi) tetap proposal. Lokasi canon Buku Pertama (Bellwether, Jalan Northglass, Rookbridge, Fasilitas Hollow Vale) belum dipetakan ke benua mana pun dalam usulan ini.
 
 ## Bentuk dunia
 Usulan awal: planet dengan geografi fisik normal, benua, pulau, samudra, pegunungan, dan wilayah bawah tanah. Ukuran, gravitasi, satelit, dan astronomi belum ditentukan.
