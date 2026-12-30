@@ -2,6 +2,8 @@
 
 **Status: DRAFT / PROPOSAL — belum disahkan.**
 
+Dokumen ini adalah menu usulan untuk peradaban **Avarran**; belum ada bentuk pemerintahan, mata uang, atau agama yang dipilih kreator dari daftar ini. Organisasi yang sudah canon adalah International Authority, KVK, Konsorsium Survei Meridian, Vellum & Iron Recovery, dan Arsip Lentera — usulan Adventurer Guild di bawah ini belum ditetapkan dan tidak boleh dianggap menggantikan organisasi-organisasi tersebut.
+
 ## Bentuk pemerintahan yang dapat digunakan
 - Monarki.
 - Kekaisaran.
