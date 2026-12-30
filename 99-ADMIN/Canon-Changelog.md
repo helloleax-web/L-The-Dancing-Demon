@@ -190,6 +190,18 @@ Jika tanggal keputusan asli tidak tercatat, jangan menebaknya. Catat sebagai **t
 - Dragonkin dan Demonic Races tidak ditetapkan sebagai ras yang ada.
 - Dokumen: `01-CANON/03-WORLD/Species-of-Avarran.md`.
 
+---
+## Status makhluk legendaris
+
+**Tanggal keputusan:** 2026-12-30
+**Tanggal pencatatan:** 2026-12-30
+**Jenis perubahan:** Keputusan canon baru; bukan retcon.
+
+- Makhluk legendaris Avarran berstatus campuran: sebagian nyata dan sangat langka, sebagian hanya legenda atau salah identifikasi.
+- Belum ditentukan makhluk mana yang nyata dan mana yang tidak.
+- Dokumen: `01-CANON/03-WORLD/Species-of-Avarran.md`.
+
+
 
 
 
